@@ -101,6 +101,10 @@ participation is covered by our [Code of Conduct](CODE_OF_CONDUCT.md).
 - Bugs and suggestions use the [issue forms](https://github.com/ITZSHOAIB/youtube-creator-skills/issues/new/choose)
 - Security issues go through [SECURITY.md](SECURITY.md) instead of public issues
 
+## Author
+
+Built by [Sohab Sk](https://sohab.dev), who [writes about AI agents and skills](https://sohab.dev/blog).
+
 ## Website deployment
 
 The documentation site lives in [`site/`](site/). It is a Vite + React + TypeScript app styled with Tailwind CSS, and it has no server code, deployment manifest, credentials, or generated deployment artifacts checked in (`site/dist` and `site/node_modules` are ignored).

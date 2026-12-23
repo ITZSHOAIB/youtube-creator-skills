@@ -153,8 +153,9 @@ export function Home() {
         </div>
       </section>
 
-      <footer className="px-6 py-4 font-mono text-xs uppercase tracking-[0.15em] text-fg/60 flex items-center justify-between border-t border-line">
+      <footer className="px-6 py-4 font-mono text-xs uppercase tracking-[0.15em] text-fg/60 flex flex-wrap items-center justify-between gap-2 border-t border-line">
         <span>© 2026 YOUTUBE-CREATOR-SKILLS</span>
+        <a href="https://sohab.dev" className="hover:text-ink hover:bg-primary px-2 py-1 border-2 border-transparent">[ Built by Sohab Sk ]</a>
         <a href="https://www.youtube.com/4techloverz" target="_blank" rel="noopener noreferrer" className="hover:text-ink hover:bg-primary px-2 py-1 border-2 border-transparent">[ YOUTUBE / 4TECHLOVERZ ]</a>
       </footer>
     </div>
